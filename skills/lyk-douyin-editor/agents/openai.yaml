@@ -1,0 +1,6 @@
+interface:
+  display_name: "LYK 抖音口播剪辑"
+  short_description: "自主理解口播、精剪重复、保留自然肤色，制作醒目大字幕并导出抖音成片"
+  default_prompt: "使用 $lyk-douyin-editor 剪辑这个口播视频，自行转录和判断重复，保持自然肤色并烧录醒目大字幕。"
+policy:
+  allow_implicit_invocation: true
